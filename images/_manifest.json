@@ -1,0 +1,336 @@
+[
+ {
+  "hash": "d0c77e98223ac2deb9b46a487263f100ddc0b698",
+  "file": "image_d0c77e98.png",
+  "source_name": "529697a1-0853-45db-9806-f9dac5103beb",
+  "node_guid": "2:3",
+  "parent_frame": null,
+  "width": 459,
+  "height": 4096,
+  "bytes": 980103,
+  "format": "png",
+  "occurrences": [
+   {
+    "node_guid": "2:3",
+    "parent_frame": null,
+    "source_name": "529697a1-0853-45db-9806-f9dac5103beb"
+   }
+  ]
+ },
+ {
+  "hash": "a7cb5065cc258af6e5ea6973a3c3ad31aef901ce",
+  "file": "截屏2026-11-03_20.39.46.png",
+  "source_name": "截屏2026-11-03 20.39.46",
+  "node_guid": "50:9",
+  "parent_frame": "50:3",
+  "width": 996,
+  "height": 924,
+  "bytes": 1612945,
+  "format": "png",
+  "occurrences": [
+   {
+    "node_guid": "50:9",
+    "parent_frame": "50:3",
+    "source_name": "截屏2026-11-03 20.39.46"
+   },
+   {
+    "node_guid": "65:97",
+    "parent_frame": "65:96",
+    "source_name": "截屏2026-11-03 20.39.46"
+   },
+   {
+    "node_guid": "70:5",
+    "parent_frame": "70:3",
+    "source_name": "截屏2026-11-03 20.39.46"
+   }
+  ]
+ },
+ {
+  "hash": "49dd6ac88f6741d42bd386e04f4020de6755e79f",
+  "file": "worksheet_photo_f00252c6.jpg",
+  "source_name": "f00252c67042bc6e98b573e27b4d0b15",
+  "node_guid": "60:90",
+  "parent_frame": null,
+  "width": 1280,
+  "height": 1707,
+  "bytes": 179509,
+  "format": "jpg",
+  "occurrences": [
+   {
+    "node_guid": "60:90",
+    "parent_frame": null,
+    "source_name": "f00252c67042bc6e98b573e27b4d0b15"
+   }
+  ]
+ },
+ {
+  "hash": "0342ec4b831d865cc44293e61a5e792fee724835",
+  "file": "worksheet_photo_15a9261f.jpg",
+  "source_name": "15a9261fcb53970bc7028469dd91e4b2",
+  "node_guid": "60:91",
+  "parent_frame": null,
+  "width": 1280,
+  "height": 1707,
+  "bytes": 146091,
+  "format": "jpg",
+  "occurrences": [
+   {
+    "node_guid": "60:91",
+    "parent_frame": null,
+    "source_name": "15a9261fcb53970bc7028469dd91e4b2"
+   }
+  ]
+ },
+ {
+  "hash": "3e1ff3b0c92e0d26698a6be4e4283895b28d8feb",
+  "file": "截屏2026-11-05_21.51.57.png",
+  "source_name": "截屏2026-11-05 21.51.57",
+  "node_guid": "65:118",
+  "parent_frame": "65:120",
+  "width": 1592,
+  "height": 1000,
+  "bytes": 1364910,
+  "format": "png",
+  "occurrences": [
+   {
+    "node_guid": "65:118",
+    "parent_frame": "65:120",
+    "source_name": "截屏2026-11-05 21.51.57"
+   }
+  ]
+ },
+ {
+  "hash": "808bbd710cdbb6d5ee706d1d017ac53f89db1480",
+  "file": "截屏2026-11-05_21.52.46.png",
+  "source_name": "截屏2026-11-05 21.52.46",
+  "node_guid": "65:116",
+  "parent_frame": "65:120",
+  "width": 1598,
+  "height": 988,
+  "bytes": 359072,
+  "format": "png",
+  "occurrences": [
+   {
+    "node_guid": "65:116",
+    "parent_frame": "65:120",
+    "source_name": "截屏2026-11-05 21.52.46"
+   }
+  ]
+ },
+ {
+  "hash": "8d3b85344decb24f51d4d8bbd7657d941afc7f8a",
+  "file": "截屏2026-11-05_21.52.09.png",
+  "source_name": "截屏2026-11-05 21.52.09",
+  "node_guid": "65:117",
+  "parent_frame": "65:120",
+  "width": 1602,
+  "height": 1004,
+  "bytes": 302590,
+  "format": "png",
+  "occurrences": [
+   {
+    "node_guid": "65:117",
+    "parent_frame": "65:120",
+    "source_name": "截屏2026-11-05 21.52.09"
+   }
+  ]
+ },
+ {
+  "hash": "5eb311d940ad094d7a84233d4f721c43dd50d7b7",
+  "file": "截屏2026-11-10_21.47.17.png",
+  "source_name": "截屏2026-11-10 21.47.17",
+  "node_guid": "76:29",
+  "parent_frame": "70:3",
+  "width": 878,
+  "height": 468,
+  "bytes": 149945,
+  "format": "png",
+  "occurrences": [
+   {
+    "node_guid": "76:29",
+    "parent_frame": "70:3",
+    "source_name": "截屏2026-11-10 21.47.17"
+   }
+  ]
+ },
+ {
+  "hash": "731bc5308f35b6673a9104ce5b5ef7db378dbc98",
+  "file": "截屏2026-11-10_21.47.51.png",
+  "source_name": "截屏2026-11-10 21.47.51",
+  "node_guid": "76:30",
+  "parent_frame": "70:3",
+  "width": 990,
+  "height": 426,
+  "bytes": 191023,
+  "format": "png",
+  "occurrences": [
+   {
+    "node_guid": "76:30",
+    "parent_frame": "70:3",
+    "source_name": "截屏2026-11-10 21.47.51"
+   }
+  ]
+ },
+ {
+  "hash": "0195e5502b9079408a320e8ea6e4f9b0ca2c4a45",
+  "file": "截屏2026-11-10_21.48.09.png",
+  "source_name": "截屏2026-11-10 21.48.09",
+  "node_guid": "76:31",
+  "parent_frame": "70:3",
+  "width": 1174,
+  "height": 420,
+  "bytes": 213941,
+  "format": "png",
+  "occurrences": [
+   {
+    "node_guid": "76:31",
+    "parent_frame": "70:3",
+    "source_name": "截屏2026-11-10 21.48.09"
+   }
+  ]
+ },
+ {
+  "hash": "0646a089a78ac39cad916c28a76e166b7bcd012f",
+  "file": "截屏2026-11-10_21.48.26.png",
+  "source_name": "截屏2026-11-10 21.48.26",
+  "node_guid": "76:32",
+  "parent_frame": "70:3",
+  "width": 1058,
+  "height": 404,
+  "bytes": 221887,
+  "format": "png",
+  "occurrences": [
+   {
+    "node_guid": "76:32",
+    "parent_frame": "70:3",
+    "source_name": "截屏2026-11-10 21.48.26"
+   }
+  ]
+ },
+ {
+  "hash": "e30dfec5f7a4e6c10a6e67e194c9009c414fc24e",
+  "file": "IMG_4223.jpg",
+  "source_name": "IMG_4223",
+  "node_guid": "87:42",
+  "parent_frame": "87:33",
+  "width": 3072,
+  "height": 4096,
+  "bytes": 4372990,
+  "format": "jpg",
+  "occurrences": [
+   {
+    "node_guid": "87:42",
+    "parent_frame": "87:33",
+    "source_name": "IMG_4223"
+   }
+  ]
+ },
+ {
+  "hash": "8c9951c1d62ca8d18d5f5b12b62965397f85312c",
+  "file": "IMG_7409.jpg",
+  "source_name": "IMG_7409",
+  "node_guid": "87:45",
+  "parent_frame": "87:33",
+  "width": 4032,
+  "height": 3024,
+  "bytes": 1548896,
+  "format": "jpg",
+  "occurrences": [
+   {
+    "node_guid": "87:45",
+    "parent_frame": "87:33",
+    "source_name": "IMG_7409"
+   }
+  ]
+ },
+ {
+  "hash": "716a0de583584e2f7cdfe2f8a9757a71149a75dd",
+  "file": "ChatGPT_图像_2026年11月10日_19_58_21-2.png",
+  "source_name": "ChatGPT 图像 2026年11月10日 19_58_21-2",
+  "node_guid": "87:78",
+  "parent_frame": "87:33",
+  "width": 1122,
+  "height": 1402,
+  "bytes": 1157251,
+  "format": "png",
+  "occurrences": [
+   {
+    "node_guid": "87:78",
+    "parent_frame": "87:33",
+    "source_name": "ChatGPT 图像 2026年11月10日 19_58_21-2"
+   }
+  ]
+ },
+ {
+  "hash": "953c8d0347d8dbe050f1de817e986f63c2d0a637",
+  "file": "ChatGPT_图像_2026年11月10日_19_58_19-1.png",
+  "source_name": "ChatGPT 图像 2026年11月10日 19_58_19-1",
+  "node_guid": "87:79",
+  "parent_frame": "87:33",
+  "width": 1086,
+  "height": 1448,
+  "bytes": 1242976,
+  "format": "png",
+  "occurrences": [
+   {
+    "node_guid": "87:79",
+    "parent_frame": "87:33",
+    "source_name": "ChatGPT 图像 2026年11月10日 19_58_19-1"
+   }
+  ]
+ },
+ {
+  "hash": "4179b3f0848d8c2fc6dc03c4b2afb96bf6059524",
+  "file": "截屏2026-11-10_11.13.22.png",
+  "source_name": "截屏2026-11-10 11.13.22",
+  "node_guid": "87:80",
+  "parent_frame": null,
+  "width": 1564,
+  "height": 1183,
+  "bytes": 129460,
+  "format": "png",
+  "occurrences": [
+   {
+    "node_guid": "87:80",
+    "parent_frame": null,
+    "source_name": "截屏2026-11-10 11.13.22"
+   }
+  ]
+ },
+ {
+  "hash": "0e77f9e848a5f922d511949f0f842d82da1d6aef",
+  "file": "截屏2026-11-18_11.12.40.png",
+  "source_name": "截屏2026-11-18 11.12.40",
+  "node_guid": "105:2",
+  "parent_frame": null,
+  "width": 1600,
+  "height": 964,
+  "bytes": 634266,
+  "format": "png",
+  "occurrences": [
+   {
+    "node_guid": "105:2",
+    "parent_frame": null,
+    "source_name": "截屏2026-11-18 11.12.40"
+   }
+  ]
+ },
+ {
+  "hash": "39224533fb22470a4e4b73d5f3a0cacc1265ba9a",
+  "file": "截屏2026-11-18_11.10.01.png",
+  "source_name": "截屏2026-11-18 11.10.01",
+  "node_guid": "105:3",
+  "parent_frame": null,
+  "width": 764,
+  "height": 988,
+  "bytes": 113795,
+  "format": "png",
+  "occurrences": [
+   {
+    "node_guid": "105:3",
+    "parent_frame": null,
+    "source_name": "截屏2026-11-18 11.10.01"
+   }
+  ]
+ }
+]
